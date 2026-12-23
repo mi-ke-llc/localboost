@@ -12,3 +12,7 @@
 #result h3{margin-bottom:12px}
 #result .actions{gap:10px;margin-top:10px}
 #status{font-size:14px;margin-top:12px}
+
+.embedded-form{min-width:0;border:1px solid var(--line);border-radius:18px;overflow:hidden;background:#f0ebf8}
+.embedded-form iframe{display:block;width:100%;height:1450px;border:0}
+.form-fallback{margin-top:22px;font-size:14px}
