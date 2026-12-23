@@ -3,23 +3,88 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Start a LocalBoost Social inquiry for your independent restaurant.">
-<title>Get started | LocalBoost Social</title>
-<link rel="stylesheet" href="style.css">
+<meta name="description" content="Inquire about LocalBoost Social's $75 monthly social content package for independent restaurants.">
+<title>Restaurant inquiry | LocalBoost Social</title>
+<link rel="stylesheet" href="signup.css">
 </head>
 <body>
-<header class="header"><div class="nav wrap">
-<a class="brand" href="index.html"><span class="logo"><svg viewBox="0 0 40 40" fill="none" aria-hidden="true"><path d="M9 28l9-10 6 5 9-13M24 10h9v9" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>LocalBoost <b>Social</b></span></a>
-<nav aria-label="Main navigation"><a href="index.html#package">The package</a><a href="index.html">Home</a></nav>
-</div></header>
-<main class="section start"><div class="wrap start-grid">
-<div><div class="eyebrow">GET STARTED</div><h1>Tell us about your place.</h1>
-<p>Complete the form to send your inquiry directly to LocalBoost Social. We will follow up about your restaurant and next steps.</p>
-<div class="feature signup-summary"><div class="eyebrow">MONTHLY PACKAGE</div><h2>$75 <small>/ month</small></h2><p>12 custom graphics, 12 captions and a monthly content calendar.</p><p>No payment is collected here.</p></div>
-<p class="form-fallback">If the form does not load, <a class="contact-link" href="https://docs.google.com/forms/d/e/1FAIpQLSeLoI-qS5aKMuYhyGt1M7BgBDZkvijTXVS_tZduPVqwcOPsUQ/viewform" target="_blank" rel="noopener">open the inquiry form in a new tab</a> or <a class="contact-link" href="mailto:localboostsocial757@gmail.com">email us directly</a>.</p>
-</div>
-<div class="embedded-form"><iframe title="LocalBoost Social restaurant inquiry form" src="https://docs.google.com/forms/d/e/1FAIpQLSeLoI-qS5aKMuYhyGt1M7BgBDZkvijTXVS_tZduPVqwcOPsUQ/viewform?embedded=true" width="640" height="1450" frameborder="0" marginheight="0" marginwidth="0">Loading inquiry form…</iframe></div>
-</div></main>
-<footer><div class="wrap foot"><a class="brand" href="index.html">LocalBoost <b>Social</b></a><span>A brand of Mi-Ke LLC</span><a href="index.html">Home</a></div></footer>
-
-</body></html>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html" aria-label="LocalBoost Social home">
+      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 40 40" fill="none"><path d="M9 28l9-10 6 5 9-13M24 10h9v9" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      <span>LocalBoost <b>Social</b></span>
+    </a>
+    <a class="back-link" href="index.html">← Back to website</a>
+  </div>
+</header>
+<main class="page">
+  <section class="intro" aria-labelledby="page-title">
+    <div class="intro-content">
+      <div class="kicker"><span></span> FOR INDEPENDENT RESTAURANTS</div>
+      <h1 id="page-title">More customers.<br><em>Less work.</em></h1>
+      <p class="intro-copy">Get a month of custom social content for your restaurant. Tell us a little about your place to get started.</p>
+      <div class="package">
+        <div class="price"><strong>$75</strong><span> / month</span></div>
+        <ul>
+          <li><span aria-hidden="true">✓</span> 12 custom graphics</li>
+          <li><span aria-hidden="true">✓</span> 12 ready to use captions</li>
+          <li><span aria-hidden="true">✓</span> Monthly content calendar</li>
+        </ul>
+      </div>
+      <figure class="sample">
+        <img src="sample-specials.png" alt="Example LocalBoost Social graphic featuring a plate of tacos" width="1254" height="1254">
+        <figcaption><span class="sample-label">SAMPLE CREATIVE</span><strong>See the style.</strong><span>Every month is tailored to your restaurant.</span></figcaption>
+      </figure>
+    </div>
+  </section>
+  <section class="form-card" aria-labelledby="form-title">
+    <div class="form-heading">
+      <div class="form-kicker">RESTAURANT INQUIRY</div>
+      <h2 id="form-title">Tell us about your place</h2>
+      <p>Share your details and we’ll follow up about next steps. No payment is collected here.</p>
+    </div>
+    <form id="inquiry" method="post" action="https://docs.google.com/forms/d/e/1FAIpQLSeLoI-qS5aKMuYhyGt1M7BgBDZkvijTXVS_tZduPVqwcOPsUQ/formResponse">
+      <label>Restaurant name <span class="required">*</span>
+        <input name="entry.2008189293" autocomplete="organization" placeholder="Your restaurant name" maxlength="120" required>
+      </label>
+      <div class="field-row">
+        <label>Your name <span class="required">*</span>
+          <input name="entry.1557712028" autocomplete="name" placeholder="Full name" maxlength="100" required>
+        </label>
+        <label>Contact email <span class="required">*</span>
+          <input name="entry.1050822102" type="email" autocomplete="email" placeholder="you@restaurant.com" maxlength="254" required>
+        </label>
+      </div>
+      <label>City and location <span class="required">*</span>
+        <input name="entry.1073881088" autocomplete="address-level2" placeholder="City or street address" maxlength="180" required>
+      </label>
+      <details class="optional">
+        <summary>+ Add website, socials or other details <span>Optional</span></summary>
+        <div class="optional-fields">
+          <label>Website or menu link
+            <input name="entry.578381654" type="url" placeholder="https://" maxlength="300">
+          </label>
+          <label>Social profiles
+            <input name="entry.1460664512" placeholder="Instagram or Facebook links" maxlength="500">
+          </label>
+          <label>Anything else?
+            <textarea name="entry.489084865" rows="4" maxlength="1000" placeholder="Hours, upcoming specials, brand colors or interest in a photo visit"></textarea>
+          </label>
+        </div>
+      </details>
+      <button class="submit" type="submit">Send inquiry <span aria-hidden="true">↗</span></button>
+      <p class="privacy">Your details go to LocalBoost Social through Google Forms so we can respond. <a href="mailto:localboostsocial757@gmail.com">Email us directly</a> if you prefer.</p>
+    </form>
+    <div id="submission" hidden aria-live="polite">
+      <h3>Submission status</h3>
+      <p>Check the confirmation from Google Forms below.</p>
+      <iframe id="receipt" name="inquiry-receipt" title="Google Forms submission confirmation" hidden></iframe>
+      <button type="button" class="retry" id="edit-inquiry">Return to inquiry</button>
+      <p class="privacy">If confirmation does not appear, email <a href="mailto:localboostsocial757@gmail.com">localboostsocial757@gmail.com</a>.</p>
+    </div>
+  </section>
+</main>
+<footer class="site-footer"><span>LocalBoost Social</span><span>A brand of Mi-Ke LLC</span></footer>
+<script src="signup.js"></script>
+</body>
+</html>
