@@ -66,9 +66,18 @@ summary span { color: var(--muted); font-weight: 500; margin-left: 5px }
 .submit:hover { background: #00665f }
 .submit:disabled { opacity: .7; cursor: wait }
 .privacy { margin-top: 12px; font-size: 12px; color: var(--muted); line-height: 1.55 }
-#submission { margin-top: 22px; padding: 16px; border: 1px solid var(--line); border-radius: 12px; background: #f6faf8 }
-#submission h3 { font-size: 22px; margin-bottom: 4px }
-#receipt { border: 0; width: 100%; height: 350px; background: white; margin-top: 12px; border-radius: 8px }
+.form-card.is-complete .form-heading { display: none }
+#submission { padding: 8px 0 0 }
+.success-icon { display: grid; place-items: center; width: 58px; height: 58px; border-radius: 18px; color: #00685f; background: #d9f5ec; margin-bottom: 22px }
+.success-icon svg { width: 34px; height: 34px }
+#submission h2 { margin: 9px 0 12px }
+#submission p, #delivery-help p { color: var(--muted); font-size: 16px; overflow-wrap: anywhere }
+#submission p strong { color: var(--ink) }
+.next-steps { margin: 24px 0; padding: 18px; background: #f0f8f5; border: 1px solid var(--line); border-radius: 12px }
+.next-steps h3 { font-size: 16px; margin-bottom: 5px; color: var(--navy) }
+.success-link { display: block; text-align: center; text-decoration: none }
+#delivery-help { margin-top: 18px; padding: 16px; border: 1px solid #ddc69a; border-radius: 12px; background: #fff8e9 }
+#delivery-help h3 { font-size: 17px; margin-bottom: 4px }
 .retry { background: transparent; color: var(--teal); text-decoration: underline; padding: 8px 0; font-size: 14px }
 [hidden] { display: none !important }
 .site-footer { display: flex; justify-content: space-between; gap: 12px; padding: 0 0 28px; color: var(--muted); font-size: 13px }

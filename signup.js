@@ -1,38 +1,51 @@
 (() => {
   const form = document.getElementById('inquiry');
+  const card = form.closest('.form-card');
   const status = document.getElementById('submission');
+  const help = document.getElementById('delivery-help');
   const receipt = document.getElementById('receipt');
   const button = form.querySelector('button[type="submit"]');
-  let submitted = false;
+  let pending = false;
   let timer;
 
-  form.addEventListener('submit', () => {
-    if (submitted) return;
-    submitted = true;
+  form.addEventListener('submit', (event) => {
+    if (pending) {
+      event.preventDefault();
+      return;
+    }
+    pending = true;
+    help.hidden = true;
     form.target = 'inquiry-receipt';
     button.disabled = true;
     button.textContent = 'Sending inquiry…';
-    status.hidden = false;
     timer = window.setTimeout(() => {
+      pending = false;
       button.disabled = false;
-      button.textContent = 'Try sending again';
-      submitted = false;
+      button.textContent = 'Send inquiry';
+      help.hidden = false;
     }, 25000);
   });
+
   receipt.addEventListener('load', () => {
-    if (!submitted) return;
+    if (!pending) return;
     window.clearTimeout(timer);
-    receipt.hidden = false;
+    pending = false;
+    document.getElementById('contact-confirmation').textContent =
+      form.querySelector('input[type="email"]').value;
     form.hidden = true;
+    help.hidden = true;
+    card.classList.add('is-complete');
+    status.hidden = false;
+    document.getElementById('success-title').focus();
   });
-  document.getElementById('edit-inquiry').addEventListener('click', () => {
-    window.clearTimeout(timer);
-    submitted = false;
+
+  document.getElementById('new-inquiry').addEventListener('click', () => {
+    form.reset();
     form.hidden = false;
     status.hidden = true;
-    receipt.hidden = true;
-    receipt.src = 'about:blank';
+    card.classList.remove('is-complete');
     button.disabled = false;
     button.textContent = 'Send inquiry';
+    form.querySelector('input').focus();
   });
 })();

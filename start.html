@@ -76,12 +76,24 @@
       <p class="privacy">Your details go to LocalBoost Social through Google Forms so we can respond. <a href="mailto:localboostsocial757@gmail.com">Email us directly</a> if you prefer.</p>
     </form>
     <div id="submission" hidden aria-live="polite">
-      <h3>Submission status</h3>
-      <p>Check the confirmation from Google Forms below.</p>
-      <iframe id="receipt" name="inquiry-receipt" title="Google Forms submission confirmation" hidden></iframe>
-      <button type="button" class="retry" id="edit-inquiry">Return to inquiry</button>
-      <p class="privacy">If confirmation does not appear, email <a href="mailto:localboostsocial757@gmail.com">localboostsocial757@gmail.com</a>.</p>
+      <div class="success-icon" aria-hidden="true">
+        <svg viewBox="0 0 32 32" fill="none"><path d="m8 16 5 5 11-11" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </div>
+      <div class="form-kicker">LOCALBOOST SOCIAL</div>
+      <h2 id="success-title" tabindex="-1">Thanks for reaching out.</h2>
+      <p>We’ll review your restaurant details and follow up at <strong id="contact-confirmation"></strong> about next steps.</p>
+      <div class="next-steps">
+        <h3>What happens next</h3>
+        <p>We’ll email you about the $75 monthly package and the materials we need to get started.</p>
+      </div>
+      <a class="submit success-link" href="index.html">Back to website</a>
+      <button type="button" class="retry" id="new-inquiry">Send another inquiry</button>
     </div>
+    <div id="delivery-help" hidden role="alert">
+      <h3>We couldn’t confirm delivery.</h3>
+      <p>Please email <a href="mailto:localboostsocial757@gmail.com">localboostsocial757@gmail.com</a> if you’re unsure your inquiry went through.</p>
+    </div>
+    <iframe id="receipt" name="inquiry-receipt" title="Inquiry delivery" tabindex="-1" aria-hidden="true" hidden></iframe>
   </section>
 </main>
 <footer class="site-footer"><span>LocalBoost Social</span><span>A brand of Mi-Ke LLC</span></footer>
