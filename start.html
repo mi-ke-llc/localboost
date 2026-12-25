@@ -41,10 +41,11 @@
     <div class="form-heading">
       <div class="form-kicker">RESTAURANT INQUIRY</div>
       <h2 id="form-title">Tell us about your place</h2>
-      <p>Share your details, then review and submit them in Google Forms. No payment is collected here.</p>
+      <p>Share your details and we’ll follow up about next steps. No payment is collected here.</p>
     </div>
-    <form id="inquiry" method="get" action="https://docs.google.com/forms/d/e/1FAIpQLSeLoI-qS5aKMuYhyGt1M7BgBDZkvijTXVS_tZduPVqwcOPsUQ/viewform">
-      <input type="hidden" name="usp" value="pp_url">
+    <form id="inquiry" method="post" action="https://docs.google.com/forms/d/e/1FAIpQLSeLoI-qS5aKMuYhyGt1M7BgBDZkvijTXVS_tZduPVqwcOPsUQ/formResponse">
+      <input type="hidden" name="fvv" value="1">
+      <input type="hidden" name="pageHistory" value="0">
       <label>Restaurant name <span class="required">*</span>
         <input name="entry.2008189293" autocomplete="organization" placeholder="Your restaurant name" maxlength="120" required>
       </label>
@@ -73,11 +74,32 @@
           </label>
         </div>
       </details>
-      <button class="submit" type="submit">Continue to submit <span aria-hidden="true">↗</span></button>
+      <button class="submit" type="submit">Send inquiry <span aria-hidden="true">↗</span></button>
       <p class="privacy">Your details go to LocalBoost Social through Google Forms so we can respond. <a href="mailto:localboostsocial757@gmail.com">Email us directly</a> if you prefer.</p>
     </form>
+    <div id="submission" hidden aria-live="polite">
+      <div class="success-icon" aria-hidden="true">
+        <svg viewBox="0 0 32 32" fill="none"><path d="m8 16 5 5 11-11" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </div>
+      <div class="form-kicker">LOCALBOOST SOCIAL</div>
+      <h2 id="success-title" tabindex="-1">Check your inbox.</h2>
+      <p>Once Google Forms records your inquiry, a welcome email will go to <strong id="contact-confirmation"></strong>.</p>
+      <div class="next-steps">
+        <h3>What happens next</h3>
+        <p>Check your inbox and spam folder. If no welcome email arrives, you can finish your inquiry directly in Google Forms.</p>
+        <a class="retry" id="finish-in-google" href="https://docs.google.com/forms/d/e/1FAIpQLSeLoI-qS5aKMuYhyGt1M7BgBDZkvijTXVS_tZduPVqwcOPsUQ/viewform">Open the prefilled Google Form</a>
+      </div>
+      <a class="submit success-link" href="index.html">Back to website</a>
+      <button type="button" class="retry" id="new-inquiry">Send another inquiry</button>
+    </div>
+    <div id="delivery-help" hidden role="alert">
+      <h3>We couldn’t confirm delivery.</h3>
+      <p>Please email <a href="mailto:localboostsocial757@gmail.com">localboostsocial757@gmail.com</a> if you’re unsure your inquiry went through.</p>
+    </div>
+    <iframe id="receipt" name="inquiry-receipt" title="Inquiry delivery" tabindex="-1" aria-hidden="true" hidden></iframe>
   </section>
 </main>
 <footer class="site-footer"><span>LocalBoost Social</span><span>A brand of Mi-Ke LLC</span></footer>
+<script src="signup.js"></script>
 </body>
 </html>

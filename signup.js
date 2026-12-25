@@ -14,6 +14,12 @@
       return;
     }
     pending = true;
+    const fallback = new URL('https://docs.google.com/forms/d/e/1FAIpQLSeLoI-qS5aKMuYhyGt1M7BgBDZkvijTXVS_tZduPVqwcOPsUQ/viewform');
+    fallback.searchParams.set('usp', 'pp_url');
+    for (const [name, value] of new FormData(form)) {
+      if (name.startsWith('entry.') && value) fallback.searchParams.set(name, value);
+    }
+    document.getElementById('finish-in-google').href = fallback.toString();
     help.hidden = true;
     form.target = 'inquiry-receipt';
     button.disabled = true;
